@@ -1,0 +1,22 @@
+hypothesis,metric,value,detail
+H1,positive news price jump (price units),6.758,"95% CI +/-0.529, n=40"
+H1,post/pre volatility ratio (positive news),1.877,95% CI +/-0.280
+H1,post-shock vol vs baseline (Wilcoxon p),0.0,treat=0.0130 base=0.0079
+H1,news-stream realized vol vs baseline (Wilcoxon p),0.0,stream=0.0097 base=0.0077
+H1,news-stream excess kurtosis vs baseline (Wilcoxon p),0.0,stream=4.616 base=1.862
+Stylized,excess kurtosis (baseline returns),2.015,n=17960
+Stylized,Hill tail exponent alpha (5% tail),4.163,+/-0.285; benchmark ~3
+H2,price jump at magnitude 10,5.486,95% CI +/-0.476
+H2,price jump at magnitude 20,7.249,95% CI +/-0.639
+H2,price jump at magnitude 30,7.488,95% CI +/-0.763
+H2,recovery time at magnitude 10,12.82,95% CI +/-1.76
+H2,recovery time at magnitude 20,25.38,95% CI +/-2.11
+H2,recovery time at magnitude 30,36.8,95% CI +/-2.63
+H2,immediate jump-vs-magnitude slope,0.1001,"r=0.369, p=0.0000"
+H2,settled response-vs-magnitude slope,0.9938,"r=0.880, p=0.0000"
+H2,recovery-time-vs-magnitude slope,1.1987,"r=0.813, p=0.0000"
+H2,"turnover post/pre (Wilcoxon p, +20)",0.0,post=30.677 pre=10.443
+H3,realized_vol_vs_gamma,0.0818,"r=0.870, p=0.0551"
+H3,convergence_speed_vs_gamma,-49.545,"r=-0.988, p=0.0015"
+H3,realized_vol_vs_chartist_scale,0.001,"r=0.992, p=0.0009"
+H3,mean_gap_vs_gamma,0.4666,"r=1.000, p=0.0000"
